@@ -1,5 +1,5 @@
 # ORIZIN_Agent
 ORIZIN_Agentは、オフラインで動作するAIアシスタントです。
-・[Home](https://github.com/Robot-Inventor/ORIZIN_Agent/wiki/Home)\n
+・[Home](https://github.com/Robot-Inventor/ORIZIN_Agent/wiki/Home)
 ・[動作環境について](https://github.com/Robot-Inventor/ORIZIN_Agent/wiki/動作環境について)
 ・[ライブラリ等の導入時に注意すべきこと](https://github.com/Robot-Inventor/ORIZIN_Agent/wiki/ライブラリ等の導入時に注意すべきこと)

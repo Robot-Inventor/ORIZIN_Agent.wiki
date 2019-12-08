@@ -1,3 +1,4 @@
+![](https://raw.githubusercontent.com/Robot-Inventor/ORIZIN_Agent/master/ORIZIN_Agent.svg)
 # ORIZIN_Agent
 ORIZIN_Agentは、オフラインで動作するAIアシスタントです。
 * [Home](https://github.com/Robot-Inventor/ORIZIN_Agent/wiki/Home)
